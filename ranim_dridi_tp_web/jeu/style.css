@@ -1,0 +1,100 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background-color: white;
+    width: 90%;
+    max-width: 600px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #5b4baf;
+    margin-bottom: 10px;
+}
+
+h2 {
+    margin: 20px 0 10px;
+}
+
+.scores {
+    display: flex;
+    justify-content: space-around;
+    margin: 30px 0;
+}
+
+.scores p {
+    font-size: 35px;
+    font-weight: bold;
+    color: #5b4baf;
+}
+
+.choix {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 10px;
+    background-color: #667eea;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #764ba2;
+    transform: scale(1.05);
+}
+
+#resultat {
+    margin: 25px 0;
+    font-size: 20px;
+    font-weight: bold;
+    color: #5b4baf;
+}
+
+#historique {
+    margin: 25px 0;
+    text-align: left;
+}
+
+#listeHistorique {
+    padding-left: 25px;
+}
+
+#listeHistorique li {
+    margin: 8px 0;
+}
+
+@media (max-width: 500px) {
+    .container {
+        padding: 20px;
+    }
+
+    button {
+        font-size: 14px;
+    }
+}

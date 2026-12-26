@@ -1,0 +1,262 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #faf7f2;
+    color: #333;
+}
+
+.navbar {
+    background-color: #382b25;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+}
+
+.logo {
+    color: #d8b77a;
+    font-size: 27px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #d8b77a;
+}
+
+.hamburger {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.hero {
+    height: 450px;
+
+    background: linear-gradient(
+        rgba(0,0,0,0.45),
+        rgba(0,0,0,0.45)
+    ), url("images/pizza.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background-color: #b68b50;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #8d6738;
+}
+
+.menu-section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.menu-section h2,
+.about-section h2,
+.reservation-section h2 {
+    font-size: 30px;
+    color: #382b25;
+    margin-bottom: 15px;
+}
+
+.description {
+    margin-bottom: 35px;
+}
+
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.food-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    padding-bottom: 20px;
+}
+
+.food-card:hover {
+    transform: translateY(-8px);
+}
+
+.food-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.food-card h3 {
+    margin: 15px 0;
+    color: #382b25;
+}
+
+.food-card p {
+    padding: 0 10px;
+    margin-bottom: 15px;
+}
+
+.food-card span {
+    color: #b68b50;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.about-section {
+    background-color: #eee5d8;
+    padding: 60px 12%;
+    text-align: center;
+    line-height: 1.8;
+}
+
+
+.reservation-section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.reservation-section form {
+    max-width: 450px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+form label {
+    display: block;
+    margin: 15px 0 8px;
+}
+
+form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #382b25;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #b68b50;
+}
+
+#message {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+
+footer {
+    background-color: #382b25;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 2;
+}
+
+.copyright {
+    margin-top: 15px;
+    color: #d8b77a;
+}
+
+
+@media (max-width: 768px) {
+
+    .hamburger {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        right: 0;
+        width: 100%;
+        background-color: #382b25;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .menu-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .menu-container {
+        grid-template-columns: 1fr;
+    }
+
+}

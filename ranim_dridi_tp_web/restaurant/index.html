@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella Vita - Restaurant Italien</title>
+    <link rel="stylesheet" href="style.css">
+   <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Bella Vita</h2>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#menu">Notre Menu</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#reservation">Réservation</a></li>
+            </ul>
+
+            <div class="hamburger" id="hamburger">☰</div>
+        </nav>
+    </header>
+
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <h1>Bienvenue chez Bella Vita</h1>
+            <p>Une expérience italienne pleine de saveurs.</p>
+            <a href="#menu" class="btn">Découvrir notre menu</a>
+        </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+
+        <h2>Notre Menu</h2>
+        <p class="description">
+            Découvrez nos spécialités préparées avec des ingrédients frais.
+        </p>
+
+        <div class="menu-container">
+
+            <div class="food-card">
+                <img src="images/pizza.jpg" alt="Pizza Margherita">
+                <h3>Pizza Margherita</h3>
+                <p>Tomate, mozzarella et basilic frais.</p>
+                <span>18 DT</span>
+            </div>
+
+            <div class="food-card">
+                <img src="images/pasta.jpg" alt="Pasta Carbonara">
+                <h3>Pasta Carbonara</h3>
+                <p>Pâtes crémeuses avec parmesan.</p>
+                <span>22 DT</span>
+            </div>
+
+            <div class="food-card">
+                <img src="images/lasagna.jpg" alt="Lasagna">
+                <h3>Lasagna</h3>
+                <p>Lasagnes à la sauce tomate et fromage.</p>
+                <span>24 DT</span>
+            </div>
+
+            <div class="food-card">
+                <img src="images/salad.jpg" alt="Caesar Salad">
+                <h3>Caesar Salad</h3>
+                <p>Salade fraîche, poulet et parmesan.</p>
+                <span>16 DT</span>
+            </div>
+
+            <div class="food-card">
+                <img src="images/tiramisu.jpg" alt="Tiramisu">
+                <h3>Tiramisu</h3>
+                <p>Dessert italien au café et mascarpone.</p>
+                <span>12 DT</span>
+            </div>
+
+            <div class="food-card">
+                <img src="images/cheesecake.jpg" alt="Cheesecake">
+                <h3>Cheesecake</h3>
+                <p>Gâteau crémeux avec une base biscuitée.</p>
+                <span>13 DT</span>
+            </div>
+
+        </div>
+    </section>
+
+   
+    <section id="apropos" class="about-section">
+
+        <h2>À propos de Bella Vita</h2>
+
+        <p>
+            Bella Vita est un restaurant inspiré de la cuisine italienne.
+            Nous proposons une sélection de pizzas, pâtes et desserts
+            préparés avec des ingrédients de qualité.
+            Notre objectif est de partager notre passion pour la cuisine
+            dans une ambiance agréable et conviviale.
+        </p>
+
+    </section>
+
+    <section id="reservation" class="reservation-section">
+
+        <h2>Réservez votre table</h2>
+
+        <p>Nous serons heureux de vous accueillir !</p>
+
+        <form id="reservationForm">
+
+            <label for="nom">Nom complet :</label>
+            <input type="text" id="nom" placeholder="Votre nom">
+
+            <label for="date">Date de réservation :</label>
+            <input type="date" id="date">
+
+            <label for="personnes">Nombre de personnes :</label>
+            <input type="number" id="personnes" min="1" max="10"
+                   placeholder="Nombre de personnes">
+
+            <button type="submit">Réserver maintenant</button>
+
+            <p id="message"></p>
+
+        </form>
+
+    </section>
+
+    <footer>
+
+        <h3>Bella Vita</h3>
+
+        <p>Adresse : La Manouba, Tunisie</p>
+        <p>Téléphone : 71 123 456</p>
+        <p>Horaires : Tous les jours de 11h00 à 23h00</p>
+
+        <p class="copyright">
+            © 2026 Bella Vita - Tous droits réservés.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
